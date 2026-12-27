@@ -1,1 +1,29 @@
-
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clothes UZ</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+body{font-family:sans-serif;background:#f4f4f4;color:#111;margin:0;padding:16px;text-align:center}
+.card{background:#fff;border-radius:12px;padding:16px;margin-bottom:12px}
+button{background:#248bda;color:#fff;border:0;border-radius:8px;padding:10px 24px}
+</style>
+</head>
+<body>
+<h1>Clothes UZ</h1>
+<div class="card">
+  <h3>👕 Klassik kiyim </h3><p>249 000 so'm</p>
+  <button onclick="tanla('Erkaklar koylagi')">Tanlash</button>
+</div>
+<div class="card">
+  <h3> klassik kiyim</h3><p>259 000 so'm</p>
+  <button onclick="tanla('Erkaklar koylagi')">Tanlash</button>
+</div>
+<script>
+Telegram.WebApp.expand();
+function tanla(nom){ alert(nom + " tanlandi"); }
+</script>
+</body>
+</html>
